@@ -1,0 +1,10 @@
+{
+  "version": "3.13.0",
+  "notes": [
+    "Song files are now .jcsong (Joy-Con Dance song) — old .jdsong files still load",
+    "Options → 🎵 use your own title, menu and pause music",
+    "A note on Load Songs about where songs can come from"
+  ],
+  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
+  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
+}
