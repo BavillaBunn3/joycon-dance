@@ -1,9 +1,9 @@
 {
-  "version": "3.14.0",
+  "version": "3.15.0",
   "notes": [
-    "🔊 Sounds page: sound packs (import a zip or folder, export as zip)",
-    "🏆 Each dancer card can have its own victory theme",
-    "Import / export dancer cards as zips"
+    "Dancer cards bring their own voice, emotes, name and victory theme",
+    "Every emoji player has its own name, emotes and phrases (the Cat meows, the Dog woofs…)",
+    "Dancer Card Maker: add a victory theme"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
