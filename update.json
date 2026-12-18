@@ -1,8 +1,7 @@
 {
-  "version": "3.16.0",
+  "version": "3.17.0",
   "notes": [
-    "Songs from newer Just Dance games (like 2022) load now",
-    "12 songs on each page of the song list"
+    "🔍 Look through a folder for extracted games: loads every game in it at once, each into its own playlist"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
