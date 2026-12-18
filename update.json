@@ -1,7 +1,7 @@
 {
-  "version": "3.17.0",
+  "version": "3.18.0",
   "notes": [
-    "🔍 Look through a folder for extracted games: loads every game in it at once, each into its own playlist"
+    "Options → 🐞 Report a bug: send a bug report on GitHub, or copy / save it"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
