@@ -1,7 +1,8 @@
 {
-  "version": "3.19.1",
+  "version": "3.20.0",
   "notes": [
-    "Fixed: songs from Just Dance on Steam/PC (like Just Dance 2017) now load. Pick the game's folder with 🔍 Look through a folder"
+    "9 new move types: Wave, Clap, Arm Circle, Push, Jump, Swing, Point, Drop and Bounce",
+    "Just Dance moves get a type from their names, which helps Let's Vibe and pictograms"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
