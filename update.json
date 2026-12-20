@@ -1,8 +1,9 @@
 {
-  "version": "3.22.0",
+  "version": "3.23.0",
   "notes": [
-    "4 songs a page under 100 songs, 10 a page above",
-    "Stick click adds Favorites; SR / SL give songs a colour (each colour is a playlist)"
+    "🏁 Modes on R / L: Dance, Exercise (calories), Teams and Let's Vibe",
+    "📸 New gold move effect: Photo Opp",
+    "Song list fixes: no more pages sliding off, favourites get a ♥"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
