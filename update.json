@@ -1,7 +1,8 @@
 {
-  "version": "3.23.2",
+  "version": "3.24.0",
   "notes": [
-    "Fixed: ◀ ▶ in Effects now goes through every gold move effect"
+    "▶ Preview for rating particles",
+    "New rating particles: Snowy, Bloomin’, Hot Stuff and Adequate"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
