@@ -1,7 +1,8 @@
 {
-  "version": "3.21.1",
+  "version": "3.22.0",
   "notes": [
-    "Glitter and Gold and Spotlights now come with their sounds, vignette and spotlights"
+    "4 songs a page under 100 songs, 10 a page above",
+    "Stick click adds Favorites; SR / SL give songs a colour (each colour is a playlist)"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
