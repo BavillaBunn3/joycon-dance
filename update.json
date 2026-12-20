@@ -1,8 +1,7 @@
 {
-  "version": "3.20.0",
+  "version": "3.21.0",
   "notes": [
-    "9 new move types: Wave, Clap, Arm Circle, Push, Jump, Swing, Point, Drop and Bounce",
-    "Just Dance moves get a type from their names, which helps Let's Vibe and pictograms"
+    "✨ New Effects menu: gold move effects “Glitter and Gold” and “Spotlights”, how they come in, rating particles, and your own effect packs"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
