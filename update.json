@@ -1,7 +1,7 @@
 {
-  "version": "3.21.0",
+  "version": "3.21.1",
   "notes": [
-    "✨ New Effects menu: gold move effects “Glitter and Gold” and “Spotlights”, how they come in, rating particles, and your own effect packs"
+    "Glitter and Gold and Spotlights now come with their sounds, vignette and spotlights"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
