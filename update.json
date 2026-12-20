@@ -1,8 +1,7 @@
 {
-  "version": "3.23.1",
+  "version": "3.23.2",
   "notes": [
-    "The mode is one box that flips with R / L",
-    "Click “Joy-Con Dance” to go back to the songs"
+    "Fixed: ◀ ▶ in Effects now goes through every gold move effect"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
