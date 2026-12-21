@@ -1,8 +1,9 @@
 {
-  "version": "3.24.0",
+  "version": "3.25.0",
   "notes": [
-    "▶ Preview for rating particles",
-    "New rating particles: Snowy, Bloomin’, Hot Stuff and Adequate"
+    "🎨 Themes are now presets (background, gold moves, particles, sounds): Close Enough, Winter Break, Spring Fling, Summer Heat, Sweater Weather",
+    "Backgrounds moved to ✨ Effects",
+    "New: Snowy Northern Lights, ❄ Blizzard gold moves, Winter Break sounds"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
