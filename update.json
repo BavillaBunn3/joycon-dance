@@ -1,9 +1,7 @@
 {
-  "version": "3.26.0",
+  "version": "3.26.1",
   "notes": [
-    "New gold moves: Heat Wave, In Bloom and Leaf Pile",
-    "📊 Player Stats (character, colour, weight, card style) and 🎭 Characters (roster, details, emotes, export)",
-    "Calories no longer cover the lyrics"
+    "Winter Break sounds are calmer and warmer (celesta, piano, strings, bass, soft sleigh bells)"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
