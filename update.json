@@ -1,8 +1,8 @@
 {
-  "version": "3.27.0",
+  "version": "3.27.1",
   "notes": [
-    "🛠 Creator: everything you can make, in one place",
-    "✨ Effect Maker: your own gold moves from pictures, GIFs or videos, with green-screen / colour removal, particles and sounds"
+    "⚡ Faster main menu with big libraries (1,000+ songs)",
+    "Covers load as you scroll; titles near you are always readable"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
