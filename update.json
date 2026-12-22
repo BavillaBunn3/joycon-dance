@@ -1,8 +1,7 @@
 {
-  "version": "3.31.2",
+  "version": "3.32.0",
   "notes": [
-    "🎵 PC .ogg maps (like bad guy) now line up with the music (load them again)",
-    "🎚 Video / Music timing in the pause menu → Options"
+    "📋 Playlists from spreadsheets: “Title | Artist” and versions like “(Alternate)”, “ALT”, “(Extreme)”"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
