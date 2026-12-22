@@ -1,8 +1,8 @@
 {
-  "version": "3.29.0",
+  "version": "3.30.0",
   "notes": [
-    "📋 Playlist Maker: playlists from Excel, LibreOffice, Google Sheets or .csv",
-    "📤 Share your playlists as a spreadsheet"
+    "📋 Playlists from spreadsheets include every version of a song (Alternate, Extreme…)",
+    "🏷 Alternate routines are labelled in the menu"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
