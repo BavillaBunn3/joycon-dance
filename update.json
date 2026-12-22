@@ -1,7 +1,8 @@
 {
-  "version": "3.26.2",
+  "version": "3.27.0",
   "notes": [
-    "Fixed: video gold move effects (and effect packs) darkening the screen"
+    "🛠 Creator: everything you can make, in one place",
+    "✨ Effect Maker: your own gold moves from pictures, GIFs or videos, with green-screen / colour removal, particles and sounds"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
