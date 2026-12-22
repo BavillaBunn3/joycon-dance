@@ -1,10 +1,8 @@
 {
-  "version": "3.28.0",
+  "version": "3.29.0",
   "notes": [
-    "🔗 Add from a Link works in the desktop apps again",
-    "💾 20 save slots for themes",
-    "💥 Rating Maker: crop your ratings from one sprite sheet (with YEAH miss)",
-    "Previews stay on the right while you scroll"
+    "📋 Playlist Maker: playlists from Excel, LibreOffice, Google Sheets or .csv",
+    "📤 Share your playlists as a spreadsheet"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
