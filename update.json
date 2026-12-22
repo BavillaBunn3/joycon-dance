@@ -1,8 +1,8 @@
 {
-  "version": "3.31.1",
+  "version": "3.31.2",
   "notes": [
-    "🎵 Alternate routines play their intros and extra sounds in sync",
-    "Alternates that use the main song’s timeline load now (load them again to get the fix)"
+    "🎵 PC .ogg maps (like bad guy) now line up with the music (load them again)",
+    "🎚 Video / Music timing in the pause menu → Options"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
