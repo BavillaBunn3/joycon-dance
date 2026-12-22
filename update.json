@@ -1,8 +1,10 @@
 {
-  "version": "3.27.1",
+  "version": "3.28.0",
   "notes": [
-    "⚡ Faster main menu with big libraries (1,000+ songs)",
-    "Covers load as you scroll; titles near you are always readable"
+    "🔗 Add from a Link works in the desktop apps again",
+    "💾 20 save slots for themes",
+    "💥 Rating Maker: crop your ratings from one sprite sheet (with YEAH miss)",
+    "Previews stay on the right while you scroll"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
