@@ -1,8 +1,8 @@
 {
-  "version": "3.31.0",
+  "version": "3.31.1",
   "notes": [
-    "💥 New rating particles: 💬 Texting, 👾 Pixel Chat and (^_^) Emoticons",
-    "OOF shows when a gold move is missed"
+    "🎵 Alternate routines play their intros and extra sounds in sync",
+    "Alternates that use the main song’s timeline load now (load them again to get the fix)"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
