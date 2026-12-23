@@ -1,9 +1,6 @@
 {
-  "version": "3.34.0",
-  "notes": [
-    "💥 Rating size, preview for Center / On top / 4 / 8 players",
-    "Rating particles picked from a grid"
-  ],
-  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
-  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
+ "version": "3.35.0",
+ "notes": "Rating effects: press X / \u22ee (or right-click) on any rating in the Rating Maker to give it a layer behind and in front (picture, GIF or a muted, trimmed video clip), come-in / while-showing / go-out animations, particles, and its own length and size. Ratings can be videos now. Y or the middle mouse button previews one rating. Right-click works like X / \u22ee everywhere, middle-click like Y.",
+ "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
+ "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
 }
