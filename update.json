@@ -1,7 +1,8 @@
 {
-  "version": "3.33.1",
+  "version": "3.34.0",
   "notes": [
-    "⚔️ X / ⋮ menu on battle tiles: play, edit, rename, delete"
+    "💥 Rating size, preview for Center / On top / 4 / 8 players",
+    "Rating particles picked from a grid"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
