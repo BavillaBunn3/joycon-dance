@@ -1,6 +1,6 @@
 {
- "version": "3.35.0",
- "notes": "Rating effects: press X / \u22ee (or right-click) on any rating in the Rating Maker to give it a layer behind and in front (picture, GIF or a muted, trimmed video clip), come-in / while-showing / go-out animations, particles, and its own length and size. Ratings can be videos now. Y or the middle mouse button previews one rating. Right-click works like X / \u22ee everywhere, middle-click like Y.",
+ "version": "3.36.0",
+ "notes": "Loading screen: a dark blue bar with a white border fills with green while the game loads your songs, dancers and dances, then says LOADED, fades out, and the title theme starts with the title menu (Play, Options and the rest).",
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
 }
