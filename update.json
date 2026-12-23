@@ -1,9 +1,7 @@
 {
-  "version": "3.33.0",
+  "version": "3.33.1",
   "notes": [
-    "☰ Playlists page + quick playlist menus (X / ⋮)",
-    "⚔️ Make your own battles · 🎥 Record a whole dance",
-    "Fixes: + / − in the menu, controllers switched on mid-song, steadier menu scrolling, full song pictures"
+    "⚔️ X / ⋮ menu on battle tiles: play, edit, rename, delete"
   ],
   "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
   "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
