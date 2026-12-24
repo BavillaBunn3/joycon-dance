@@ -1,10 +1,9 @@
 {
- "version": "3.40.0",
+ "version": "3.41.0",
  "notes": [
-  "🎚 Sound layers (Ⓧ / ⋮ / right-click on a song → 🔁 Version & sounds): tick what plays together, lined up with the dance — its own music, its own background sounds, another song's music, and music files. Each layer has its own volume and timing",
-  "For an alternate that only plays background sounds, keep its own track on and add the main song's music. For Boss Witch, turn its own music off, add the uncensored file, and keep its sound effects",
-  "🔔 Add your own sound effects at any moment in a song: move them with When (0.1 s steps, Ⓧ jumps to the next move, or type a time), set their volume, and Ⓐ plays them from just before",
-  "Songs you gave other music in 3.39 keep it as a layer. Pause → Options → Music timing moves the song's music and its music layers together"
+  "🗣 Title read: as the title screen comes up, a character says “Joy-Con Dance!”, picked at random from everyone who has a title read (Bunn3 for now). The title music dips while they talk",
+  "Options → Sounds → 🗣 Title voice: Random, a certain character, or Off",
+  "Characters you make can have a “Title read” line too (Characters → Create / Edit → Title read), and they join the random pick"
  ],
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
