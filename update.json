@@ -1,8 +1,10 @@
 {
- "version": "3.39.1",
+ "version": "3.40.0",
  "notes": [
-  "🔁 Version & music: “Keep this song’s own background sounds” is now on by default",
-  "🎧 Listen: the menu music fades out in 0.5 s as the song fades in, and fades back after about 10 s (or when you press Ⓨ again or leave). Ⓨ / middle-click listens from anywhere on that page"
+  "🎚 Sound layers (Ⓧ / ⋮ / right-click on a song → 🔁 Version & sounds): tick what plays together, lined up with the dance — its own music, its own background sounds, another song's music, and music files. Each layer has its own volume and timing",
+  "For an alternate that only plays background sounds, keep its own track on and add the main song's music. For Boss Witch, turn its own music off, add the uncensored file, and keep its sound effects",
+  "🔔 Add your own sound effects at any moment in a song: move them with When (0.1 s steps, Ⓧ jumps to the next move, or type a time), set their volume, and Ⓐ plays them from just before",
+  "Songs you gave other music in 3.39 keep it as a layer. Pause → Options → Music timing moves the song's music and its music layers together"
  ],
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
