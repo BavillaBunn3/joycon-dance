@@ -1,12 +1,8 @@
 {
- "version": "3.39.0",
+ "version": "3.39.1",
  "notes": [
-  "🔁 Version & music: press Ⓧ / ⋮ / right-click on a song → 🔁 Version & music…",
-  "Use the music from another song you have, like the main version for an alternate that only plays background sounds (Another One Bites The Dust Alternate). Songs with a similar name are listed first",
-  "Use a music file (mp3, ogg, wav, m4a…), like the uncensored original of Boss Witch: it's lined up with the song automatically, then you can fine-tune Music timing",
-  "Replace with another version: pick the same song's .ipk from another system (like Xbox). It takes the song's place and is kept from then on",
-  "📌 Keep this version: loading the song again from any system won't replace it",
-  "Load Songs → 🔁 Versions & music: find a song to change, and see every song you've changed"
+  "🔁 Version & music: “Keep this song’s own background sounds” is now on by default",
+  "🎧 Listen: the menu music fades out in 0.5 s as the song fades in, and fades back after about 10 s (or when you press Ⓨ again or leave). Ⓨ / middle-click listens from anywhere on that page"
  ],
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
