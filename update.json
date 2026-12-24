@@ -1,8 +1,9 @@
 {
- "version": "3.37.1",
+ "version": "3.38.0",
  "notes": [
-  "📝 The update notice and “What’s new” show their notes again (the last few updates were missing them)",
-  "🌐 Your own copy now knows the update address too; before it switches to the public online version it asks first, since that one doesn’t have your built-in sounds and songs"
+  "👋 First-time guide: the first time the game is opened, a few short pages show how to pair and connect Joy-Cons, the buttons (Joy-Con, mouse and keyboard), how to add songs, and how updates work",
+  "See it again any time: Options → 👋 First-time guide",
+  "The download page (README) has the same first-time steps"
  ],
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
