@@ -1,6 +1,6 @@
 {
- "version": "3.36.0",
- "notes": "Loading screen: a dark blue bar with a white border fills with green while the game loads your songs, dancers and dances, then says LOADED, fades out, and the title theme starts with the title menu (Play, Options and the rest).",
+ "version": "3.37.0",
+ "notes": "Preferred versions (Load Songs \u2192 \u2b50 Preferred versions): tick the systems whose extractions you trust (Switch, Wii U, Wii, PS4, PS3, Xbox, PC, Stadia). When you load a song you already have, the version from a preferred system is kept and the other is skipped, so loading Switch songs over a friend's Xbox ones swaps them in. A one-press option ticks all the motion-controller systems. Song details show which system a song came from. A song loaded again without a name keeps the name it had, and the old version's space is freed.",
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
 }
