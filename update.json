@@ -1,6 +1,9 @@
 {
- "version": "3.37.0",
- "notes": "Preferred versions (Load Songs \u2192 \u2b50 Preferred versions): tick the systems whose extractions you trust (Switch, Wii U, Wii, PS4, PS3, Xbox, PC, Stadia). When you load a song you already have, the version from a preferred system is kept and the other is skipped, so loading Switch songs over a friend's Xbox ones swaps them in. A one-press option ticks all the motion-controller systems. Song details show which system a song came from. A song loaded again without a name keeps the name it had, and the old version's space is freed.",
+ "version": "3.37.1",
+ "notes": [
+  "📝 The update notice and “What’s new” show their notes again (the last few updates were missing them)",
+  "🌐 Your own copy now knows the update address too; before it switches to the public online version it asks first, since that one doesn’t have your built-in sounds and songs"
+ ],
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
 }
