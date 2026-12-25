@@ -1,9 +1,14 @@
 {
- "version": "3.41.0",
+ "version": "3.42.0",
  "notes": [
-  "🗣 Title read: as the title screen comes up, a character says “Joy-Con Dance!”, picked at random from everyone who has a title read (Bunn3 for now). The title music dips while they talk",
-  "Options → Sounds → 🗣 Title voice: Random, a certain character, or Off",
-  "Characters you make can have a “Title read” line too (Characters → Create / Edit → Title read), and they join the random pick"
+  "🏆 Achievements: a new page at the bottom of the sidebar, with 38 to unlock and a progress bar on each. A trophy pops up in the corner when you get one",
+  "Dancing: dance to 10, 50, 100, 200 … up to 1000 songs; play a battle song; 10 dances in one day and 20 songs in Exercise mode",
+  "Stars: Flawless (only PERFECT and YEAH in a song), the Black Star, and Superstar (5 stars), Mega Star and Ultra Star ×10 / 30 / 60 / 100",
+  "Joy-Con: press every button on a Joy-Con (not Home or Capture)",
+  "Making things: a dance, a character, a character with more than 30 voice lines, a gold move effect, ratings, a theme, a sound pack, and putting in songs from your own extracted game",
+  "🖤 The black star: the last star on the meter (Perfect Star) now pulses black and white once you reach it, and so does its badge on the results",
+  "🎨 Theme Maker (Creator or Themes → ＋ Make a theme): an animated background, your own picture, GIF or video (muted, on a loop), one colour or a gradient; darken, blur and slow zoom; highlight, second, panel, text and page colours (◀ ▶ palette, or click for any colour); 🪄 pick the colours from the background; plus gold moves, ratings and sounds. You see it live behind the menu while you make it",
+  "Your themes are listed in 🎨 Themes (Ⓧ / ⋮ to edit, share or delete), and you can share them as a .zip and load friends' themes"
  ],
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
