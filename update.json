@@ -1,10 +1,8 @@
 {
- "version": "3.43.0",
+ "version": "3.44.0",
  "notes": [
-  "⭐ The stars on your player card are bigger, and each one falls from the sky spinning, lands with a thud and shakes your card",
-  "💙 Mega Star: the 5 stars spin and turn blue · 💗 Ultra Star: they spin and turn pink · 🖤 Perfect Star: they spin and pulse black and white",
-  "🌈 TRUE PERFECTION: a Perfect Star on Hard judging (it used to be called Hardcore Star). The stars glow rainbow, and it shows on the results",
-  "The results and the song details colour your stars to match: gold, blue for Mega, pink for Ultra, black-and-white for Perfect Star, rainbow for True Perfection"
+  "🤫 Secret cheats: type certain words or phrases in the search bar to set off a little surprise (a sound, a voice, confetti, a glitch…) and unlock a secret achievement. There are 10 to find, shown as ??? in 🏆 Achievements until you do",
+  "Things you made before achievements existed now count: dances, characters (and their voice lines), gold move effects, ratings, themes, sound packs and loaded Just Dance maps"
  ],
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
