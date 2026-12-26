@@ -1,8 +1,8 @@
 {
- "version": "3.44.0",
+ "version": "3.45.0",
  "notes": [
-  "🤫 Secret cheats: type certain words or phrases in the search bar to set off a little surprise (a sound, a voice, confetti, a glitch…) and unlock a secret achievement. There are 10 to find, shown as ??? in 🏆 Achievements until you do",
-  "Things you made before achievements existed now count: dances, characters (and their voice lines), gold move effects, ratings, themes, sound packs and loaded Just Dance maps"
+  "🔑 Cheat codes: type a phrase in the search bar to get an achievement right away. It starts with “look at what i bought” (Collector) and “i literally made you” (Character Creator)",
+  "Make your own in 🏆 Achievements → 🔑 Cheat codes: type the phrase and pick the achievement it gives with ◀ ▶. Achievements you got with a code show 🔑"
  ],
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
