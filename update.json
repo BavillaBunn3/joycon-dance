@@ -1,8 +1,8 @@
 {
- "version": "3.45.0",
+ "version": "3.45.1",
  "notes": [
-  "🔑 Cheat codes: type a phrase in the search bar to get an achievement right away. It starts with “look at what i bought” (Collector) and “i literally made you” (Character Creator)",
-  "Make your own in 🏆 Achievements → 🔑 Cheat codes: type the phrase and pick the achievement it gives with ◀ ▶. Achievements you got with a code show 🔑"
+  "🔑 Cheat codes and achievements tidied up",
+  "A few small surprises… 🥚"
  ],
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
