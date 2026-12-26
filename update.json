@@ -1,8 +1,9 @@
 {
- "version": "3.45.1",
+ "version": "3.46.0",
  "notes": [
-  "🔑 Cheat codes and achievements tidied up",
-  "A few small surprises… 🥚"
+  "⌨️ Keyboard as a controller: A S D F = Ⓐ Ⓑ Ⓧ Ⓨ, Q / E = L·ZL / R·ZR (change dance mode), Enter = ＋ (start and pause), W = stick press (favourite), Z / C = SL / SR (song colour). Arrow keys still move",
+  "They work everywhere Joy-Con buttons do: menus, ⋮ menus, previews, picking your dancer, the pause menu. Typing in a box still types normally",
+  "Turn it off in Options → ⌨️ Keyboard as a controller. The first-time guide's button table shows the keys too"
  ],
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
