@@ -1,11 +1,8 @@
 {
- "version": "3.47.0",
+ "version": "3.47.1",
  "notes": [
-  "💿 Drive (in the sidebar, above Achievements): keep your dances on a USB flash drive, SD card, CD or Blu-ray and play them on any computer",
-  "💾 Put songs on a drive: pick all your songs, your favourites or a playlist, then the drive. It makes a “Joy-Con Dance” folder on it (songs already there are skipped, so it's quick to top up). For a CD or Blu-ray, save to a folder and burn that onto the disc",
-  "💿 Put a drive in: its songs show up in their own playlist and play straight off the drive. Nothing is copied to the computer, and ⏏ Take out removes them again (your scores stay). Drives you used before can go back in with one click. Just Dance maps (.ipk) or .jcsong files on a drive can be copied in",
-  "The player is a little boombox: a CD or Blu-ray drops on top and spins, an SD card clicks into its slot, a USB stick slides into its port, and its speaker eyes bounce while a drive is in",
-  "Data manager: theme backgrounds and the music and sound effects you added to songs are no longer counted as unused files, and song backups include them"
+  "💾 Drive: putting songs on a flash drive did nothing when you picked the drive itself (like E:\\). Windows won't let apps write to the very top of a drive, and the game didn't say so. Now it tells you, and offers to save the songs as one file instead (that can go on the top of the drive)",
+  "New: 💾 Save them as one file… and 💿 Pick song files on a drive…, for when the folder picker can't be used. Picking a folder named “Joy-Con Dance” uses it as it is"
  ],
  "zip": "https://raw.githubusercontent.com/BavillaBunn3/joycon-dance/main/joycon-dance.zip",
  "page": "https://github.com/BavillaBunn3/joycon-dance/releases/latest"
